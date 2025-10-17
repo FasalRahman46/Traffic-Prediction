@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather and Traffic Data</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #333;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #333;
+        }
+        .data-container {
+            background-color: #444;
+            padding: 30px;
+            border-radius: 8px;
+            width: 400px;
+            text-align: center;
+        }
+        .data-container h2 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+        .data-item {
+            background-color: #555;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            font-size: 16px;
+            text-align: left;
+        }
+        .data-item span {
+            color: #4CAF50;
+        }
+        .data-item h3 {
+            margin: 0;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #4CAF50;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        .submit-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="data-container">
+            <h2>Weather and Traffic Information</h2>
+            <div class="data-item">
+                <h3>📍 Origin:</h3>
+                <p><span>{{ origin }}</span></p>
+            </div>
+            <div class="data-item">
+                <h3>📍 Destination:</h3>
+                <p><span>{{ destination }}</span></p>
+            </div>
+            <div class="data-item">
+                <h3>🚦 Traffic:</h3>
+                <p><span>{{ traffic_status }}</span></p>
+            </div>
+            <div class="data-item">
+                <h3>🌡️ Temperature:</h3>
+                <p><span>{{ temperature }}°C</span></p>
+            </div>
+            <div class="data-item">
+                <h3>💧 Humidity:</h3>
+                <p><span>{{ humidity }}%</span></p>
+            </div>
+            <div class="data-item">
+                <h3>💨 Wind Speed:</h3>
+                <p><span>{{ wind_speed }} m/s</span></p>
+            </div>
+            <div class="data-item">
+                <h3>🚧 Predicted Accident Risk:</h3>
+                <p><span>{{ accident_risk|floatformat:2 }}%</span></p>
+
+    </div>
+</body>
+</html>
