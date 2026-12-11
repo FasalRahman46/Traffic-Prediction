@@ -83,6 +83,7 @@
                 </div>
             {% endif %}
 
+            {% for message in messages %}<p role="alert">{{ message }}</p>{% endfor %}
             <form action="" method="POST">
                 {% csrf_token %}
                 <input type="text" class="input-field" placeholder="Username" name="username" required>
