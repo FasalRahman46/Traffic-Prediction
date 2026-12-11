@@ -22,7 +22,7 @@
         }
         .login-form {
             background-color: #444;
-            padding: 30px;
+            padding: 30px;F
             border-radius: 8px;
             width: 300px;
             text-align: center;
@@ -83,13 +83,14 @@
                 </div>
             {% endif %}
 
+            {% for message in messages %}<p role="alert">{{ message }}</p>{% endfor %}
             <form action="" method="POST">
                 {% csrf_token %}
                 <input type="text" class="input-field" placeholder="Username" name="username" required>
                 <input type="password" class="input-field" placeholder="Password" name="password" required>
                 <button type="submit" class="submit-btn">Login</button>
             </form>
-            <p>Don't have an account? <a href="/register/" class="link">Register</a></p>
+
         </div>
     </div>
 </body>
