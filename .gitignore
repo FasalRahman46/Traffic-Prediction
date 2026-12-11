@@ -7,3 +7,9 @@ __pycache__/
 venv/
 *.sqlite3
 *.log
+
+staticfiles/
+*.sqlite3-*
+*.db
+.coverage
+.pytest_cache/
